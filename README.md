@@ -11,7 +11,7 @@ A distributed editorial pipeline combining **Render Workflows** for orchestratio
   <a href="https://mastra.ai" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Mastra-Agents-ff6b6b?logoColor=white" alt="Mastra" />
   </a>
-  <a href="https://discord.gg/gvC7ceS9YS" target="_blank" rel="noopener noreferrer">
+  <a href="https://render.com/discord" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Discord-Render%20Developers-5865F2?logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
@@ -130,7 +130,7 @@ render.yaml                  Web service Blueprint
 **Render:**
 - <a href="https://render.com/docs/workflows?utm_source=partner&utm_medium=partnerships&utm_campaign=2026_partnership_mastra" target="_blank" rel="noopener noreferrer">Render Workflows Documentation</a>
 - <a href="https://render.com/docs/workflows-defining?utm_source=partner&utm_medium=partnerships&utm_campaign=2026_partnership_mastra" target="_blank" rel="noopener noreferrer">Defining tasks</a>
-- <a href="https://discord.gg/gvC7ceS9YS" target="_blank" rel="noopener noreferrer">Render Developers Discord</a>
+- <a href="https://render.com/discord" target="_blank" rel="noopener noreferrer">Render Developers Discord</a>
 
 **Mastra:**
 - <a href="https://mastra.ai/integrations/deploy/render" target="_blank" rel="noopener noreferrer">Mastra on Render</a>
